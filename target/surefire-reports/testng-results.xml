@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-05T22:58:18 SAST" name="Suite" finished-at="2026-06-05T23:01:00 SAST" duration-ms="162123">
+    <groups>
+      <group name="purchase">
+        <method signature="standAloneTest.SubmitOrder(java.lang.String,java.lang.String)[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" name="SubmitOrder" class="rahulShettyAcademy.Test.standAloneTest"/>
+      </group> <!-- purchase -->
+    </groups>
+    <test started-at="2026-06-05T22:58:18 SAST" name="error validation Test" finished-at="2026-06-05T23:00:58 SAST" duration-ms="160121">
+      <class name="rahulShettyAcademy.Test.ErrorValidation">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:rahulShettyAcademy.Test.ErrorValidation@342c38f8]" started-at="2026-06-05T22:58:18 SAST" name="launchApp" finished-at="2026-06-05T22:58:37 SAST" duration-ms="18550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="SubmitOrder()[pri:0, instance:rahulShettyAcademy.Test.ErrorValidation@342c38f8]" started-at="2026-06-05T22:58:37 SAST" name="SubmitOrder" finished-at="2026-06-05T22:59:02 SAST" duration-ms="25028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:rahulShettyAcademy.Test.ErrorValidation@342c38f8]" started-at="2026-06-05T22:59:02 SAST" name="close" finished-at="2026-06-05T22:59:07 SAST" duration-ms="5001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- rahulShettyAcademy.Test.ErrorValidation -->
+      <class name="rahulShettyAcademy.Test.standAloneTest">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T22:58:18 SAST" name="launchApp" finished-at="2026-06-05T22:58:38 SAST" duration-ms="19753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="SubmitOrder(java.lang.String,java.lang.String)[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T22:58:38 SAST" name="SubmitOrder" data-provider="getData" finished-at="2026-06-05T22:59:24 SAST" duration-ms="46419" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kmfiston@yahoo.fr ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rahulshetty1Academy#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T22:59:24 SAST" name="close" finished-at="2026-06-05T22:59:26 SAST" duration-ms="1493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T22:59:26 SAST" name="launchApp" finished-at="2026-06-05T22:59:45 SAST" duration-ms="18906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="SubmitOrder(java.lang.String,java.lang.String)[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T22:59:45 SAST" name="SubmitOrder" data-provider="getData" finished-at="2026-06-05T23:00:31 SAST" duration-ms="46620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[anshika@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Iamking@000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T23:00:31 SAST" name="close" finished-at="2026-06-05T23:00:35 SAST" duration-ms="3413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T23:00:35 SAST" name="launchApp" finished-at="2026-06-05T23:00:53 SAST" duration-ms="18434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T23:00:53 SAST" name="orderHistoryTest" finished-at="2026-06-05T23:00:56 SAST" depends-on-methods="rahulShettyAcademy.Test.standAloneTest.SubmitOrder" duration-ms="2586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+        <test-method is-config="true" signature="close()[pri:0, instance:rahulShettyAcademy.Test.standAloneTest@47faa49c]" started-at="2026-06-05T23:00:56 SAST" name="close" finished-at="2026-06-05T23:00:58 SAST" duration-ms="2400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- rahulShettyAcademy.Test.standAloneTest -->
+    </test> <!-- error validation Test -->
+    <test started-at="2026-06-05T23:01:00 SAST" name="submit Test" finished-at="2026-06-05T23:01:00 SAST" duration-ms="5">
+    </test> <!-- submit Test -->
+  </suite> <!-- Suite -->
+</testng-results>

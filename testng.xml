@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Suite">
+<listeners>
+<listener class-name="rahulShettyAcademy.Test.Listeners"></listener>
+</listeners>
+  <test thread-count="5" name="error validation Test">
+    <classes>
+      <class name="rahulShettyAcademy.Test.standAloneTest"/>
+      <class name="rahulShettyAcademy.Test.ErrorValidation"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" name="submit Test">
+    <classes>
+     
+      <class name="rahulShettyAcademy.Test.BaseTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

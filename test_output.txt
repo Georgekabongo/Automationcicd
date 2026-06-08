@@ -1,0 +1,46 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< TestngProject:TestngProject >---------------------
+[INFO] Building TestngProject 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ TestngProject ---
+[INFO] Deleting C:\Users\Kabongo QA Engineer\eclipse-workspace\FrameWork2\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ TestngProject ---
+[INFO] skip non existing resourceDirectory C:\Users\Kabongo QA Engineer\eclipse-workspace\FrameWork2\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ TestngProject ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 17 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ TestngProject ---
+[INFO] skip non existing resourceDirectory C:\Users\Kabongo QA Engineer\eclipse-workspace\FrameWork2\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ TestngProject ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.5:test (default-test) @ TestngProject ---
+[INFO] No tests to run.
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Exception in thread "TestNG-test-error validation Test-1" java.lang.NullPointerException: Cannot invoke "org.testng.thread.IWorker.getTasks()" because "worker" is null
+	at org.testng.internal.thread.graph.GraphOrchestrator.setStatus(GraphOrchestrator.java:119)
+	at org.testng.internal.thread.graph.GraphOrchestrator.afterExecute(GraphOrchestrator.java:78)
+	at org.testng.internal.thread.graph.TestNGFutureTask.done(TestNGFutureTask.java:34)
+	at java.base/java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:381)
+	at java.base/java.util.concurrent.FutureTask.setException(FutureTask.java:250)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:269)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+^C
